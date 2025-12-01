@@ -81,15 +81,21 @@ AutoEcole34/
 
 ### Chaîne de Connexion
 
-La chaîne de connexion à la base de données peut être configurée de deux manières :
+La chaîne de connexion à la base de données peut être configurée de trois manières :
 
-1. **Dans le code** (FrmDemarrage.cs) - pour un démarrage automatique
-2. **Via le formulaire de connexion** (FrmConnexion) - pour une connexion manuelle
+1. **Dans le fichier App.config** - Configuration centralisée (recommandé)
+2. **Dans le code** (FrmDemarrage.cs) - pour un démarrage automatique
+3. **Via le formulaire de connexion** (FrmConnexion) - pour une connexion manuelle
 
-Format de la chaîne de connexion :
+**Format de la chaîne de connexion :**
 ```
 Data Source=SERVEUR; Initial Catalog=BASE_DE_DONNEES; User ID=LOGIN; Password=MOT_DE_PASSE
 ```
+
+**⚠️ Sécurité :** 
+- Ne commitez jamais votre fichier `App.config` avec des mots de passe en clair
+- Utilisez `App.config.example` comme modèle
+- En production, utilisez des variables d'environnement ou un système de gestion de secrets
 
 ## 📖 Utilisation
 
@@ -135,6 +141,8 @@ L'application utilise une base de données SQL Server avec les tables suivantes 
 
 ## 📝 Licence
 
+Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
+
 Ce projet est un projet éducatif développé dans le cadre d'une formation.
 
 ## 👤 Auteur
@@ -143,7 +151,7 @@ Ce projet est un projet éducatif développé dans le cadre d'une formation.
 
 ## 🤝 Contribution
 
-Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
+Les contributions sont les bienvenues ! Consultez le fichier [CONTRIBUTING.md](CONTRIBUTING.md) pour plus d'informations sur comment contribuer au projet.
 
 ## 📞 Support
 
